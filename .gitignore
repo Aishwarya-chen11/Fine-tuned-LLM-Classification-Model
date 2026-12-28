@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+gpt2/
+*.pth
+sms_spam_collection*

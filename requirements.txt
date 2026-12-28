@@ -1,0 +1,10 @@
+numpy>=2.1,<2.4
+protobuf<7
+tensorflow>=2.22,<2.23  # only used to read the GPT-2 weight files
+requests
+tiktoken
+torch
+tqdm
+matplotlib
+jupyter
+pandas
